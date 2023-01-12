@@ -13,4 +13,4 @@ I find this useful when setting up files for projects that all have unique names
 
 [image]
 
-quicksave will run through the github save actions much faster than pushing them through manually
+qwcksave will run through the github save actions much faster than pushing them through manually
