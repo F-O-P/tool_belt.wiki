@@ -7,3 +7,10 @@
 cpcat will target a file of your choice and then create 1-99 copies of it.
 
 I find this useful when setting up files for projects that all have unique names but need to have the same permissions.
+
+
+### quicksave
+
+[image]
+
+quicksave will run through the github save actions much faster than pushing them through manually
